@@ -1,0 +1,12 @@
+spec_version: 1
+name: drug_target_validation
+type: space
+runtime: fastapi
+app: server.app:app
+port: 8000
+description: "RL environment for drug target validation — agent investigates a proposed drug target and makes a go/no-go recommendation"
+tags:
+  - biology
+  - drug-discovery
+  - pharma
+  - world-modeling
